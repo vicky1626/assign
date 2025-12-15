@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: gist-api-config
+  namespace: gist-api
+data:
+  LOG_LEVEL: "INFO"
